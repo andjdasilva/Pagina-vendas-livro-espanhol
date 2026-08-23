@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Mi Primer Camino de Oración en Familia — Guía Digital Interactiva</title>
+<meta name="description" content="El libro digital interactivo que te ayuda a crear una rutina de oración con tus hijos — de forma sencilla, amorosa y posible. Desde €9,70."/>
+
+<!-- ★ GOOGLE ADS TAG — Reemplaza AW-XXXXXXXXXX con tu ID real -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-XXXXXXXXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-XXXXXXXXXX');
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet"/>
+
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+:root{
+  --noite:#0F0C1E;
+  --noite2:#1A1535;
+  --roxo:#7457D7;
+  --gold:#F4BD4B;
+  --gold2:#FFD980;
+  --rosa:#FF8FCF;
+  --verde:#60C8A3;
+  --creme:#FFFAF5;
+  --creme2:#F5EDE0;
+  --text-dark:#15122B;
+  --text-mid:#4A3B6E;
+  --text-light:#8B7DB5;
+}
+html{scroll-behavior:smooth;}
+body{font-family:'Nunito',sans-serif;background:var(--creme);color:var(--text-dark);overflow-x:hidden;}
+img{max-width:100%;display:block;}
+
+/* ── UTILS ─────────────────────────────────── */
+.container{max-width:960px;margin:0 auto;padding:0 20px;}
+.container-sm{max-width:680px;margin:0 auto;padding:0 20px;}
+.gold{color:var(--gold);}
+.roxo{color:var(--roxo);}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  background:linear-gradient(135deg,var(--gold),var(--gold2));
+  color:#1A1030;border:none;border-radius:50px;
+  font-family:'Nunito',sans-serif;font-weight:900;font-size:1.05rem;
+  padding:18px 40px;cursor:pointer;text-decoration:none;
+  box-shadow:0 6px 30px rgba(244,189,75,.45);
+  transition:transform .2s cubic-bezier(.34,1.56,.64,1),box-shadow .2s;
+  -webkit-tap-highlight-color:transparent;
+}
+.btn:hover{transform:translateY(-3px) scale(1.03);box-shadow:0 12px 40px rgba(244,189,75,.55);}
+.btn-lg{font-size:1.2rem;padding:22px 56px;}
+.btn-ghost{background:transparent;border:2px solid var(--gold);color:var(--gold);box-shadow:none;}
+.btn-ghost:hover{background:var(--gold);color:#1A1030;box-shadow:0 8px 24px rgba(244,189,75,.3);}
+.section-label{font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--gold);margin-bottom:12px;display:block;}
+.display{font-family:'Cormorant Garamond',serif;font-weight:700;line-height:1.15;}
+
+/* ── NAV ────────────────────────────────────── */
+nav{background:var(--noite);padding:14px 20px;position:sticky;top:0;z-index:99;
+  box-shadow:0 2px 20px rgba(0,0,0,.4);}
+.nav-inner{max-width:960px;margin:0 auto;display:flex;align-items:center;
+  justify-content:space-between;gap:16px;}
+.nav-logo{font-family:'Cormorant Garamond',serif;font-size:1.15rem;font-weight:700;
+  color:white;text-decoration:none;line-height:1.2;}
+.nav-logo span{color:var(--gold);}
+.nav-cta .btn{padding:10px 24px;font-size:.9rem;}
+
+/* ── HERO ───────────────────────────────────── */
+#hero{background:linear-gradient(160deg,#0F0C1E 0%,#1E1248 60%,#2A1A40 100%);
+  padding:80px 20px 70px;text-align:center;position:relative;overflow:hidden;}
+#hero::before{
+  content:'';position:absolute;inset:0;
+  background:radial-gradient(ellipse 60% 50% at 50% 0%,rgba(116,87,215,.25),transparent);
+  pointer-events:none;
+}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:8px;
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);
+  border-radius:30px;padding:6px 16px;margin-bottom:32px;
+  font-size:.78rem;font-weight:700;color:rgba(255,255,255,.7);letter-spacing:.06em;text-transform:uppercase;}
+.hero-star{font-size:.9rem;}
+#hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(2.2rem,5vw,3.8rem);
+  font-weight:700;color:white;line-height:1.1;margin-bottom:22px;
+  max-width:750px;margin-left:auto;margin-right:auto;}
+#hero h1 em{color:var(--gold);font-style:normal;}
+.hero-sub{font-size:clamp(.95rem,2vw,1.12rem);color:rgba(255,255,255,.72);
+  max-width:540px;margin:0 auto 36px;line-height:1.7;}
+.hero-cta-group{display:flex;flex-direction:column;align-items:center;gap:12px;margin-bottom:48px;}
+.hero-price-note{font-size:.82rem;color:rgba(255,255,255,.5);letter-spacing:.03em;}
+.hero-price-note strong{color:var(--gold2);}
+.hero-badges{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:48px;}
+.badge{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);
+  border-radius:8px;padding:7px 14px;font-size:.75rem;color:rgba(255,255,255,.65);
+  font-weight:600;display:flex;align-items:center;gap:6px;}
+.hero-img-wrap{max-width:600px;margin:0 auto;position:relative;}
+.hero-img-wrap::before{
+  content:'';position:absolute;inset:-2px;
+  background:linear-gradient(135deg,var(--gold),var(--roxo),var(--rosa));
+  border-radius:20px;z-index:0;opacity:.6;filter:blur(8px);
+}
+.hero-device-mock{position:relative;z-index:1;border-radius:18px;
+  background:var(--noite2);overflow:hidden;
+  box-shadow:0 24px 60px rgba(0,0,0,.5);}
+.hero-device-mock img{width:100%;border-radius:18px;}
+.hero-device-bar{background:rgba(255,255,255,.05);padding:10px 16px;
+  display:flex;align-items:center;gap:8px;}
+.browser-dot{width:10px;height:10px;border-radius:50%;}
+.hero-screen-text{padding:28px;text-align:left;}
+.screen-title{font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:700;
+  color:var(--gold);margin-bottom:10px;}
+.screen-pages{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px;}
+.screen-page{background:rgba(255,255,255,.05);border-radius:8px;padding:10px;font-size:.72rem;
+  color:rgba(255,255,255,.6);text-align:center;}
+.screen-page-num{font-size:1rem;font-weight:800;color:var(--gold);display:block;margin-bottom:2px;}
+
+/* ── TRUST STRIP ────────────────────────────── */
+#trust{background:var(--noite);padding:20px 20px;}
+.trust-inner{max-width:860px;margin:0 auto;display:flex;flex-wrap:wrap;
+  justify-content:center;gap:24px;}
+.trust-item{display:flex;align-items:center;gap:8px;
+  font-size:.8rem;font-weight:700;color:rgba(255,255,255,.55);}
+.trust-item span:first-child{font-size:1.1rem;}
+
+/* ── PAIN ───────────────────────────────────── */
+#pain{background:var(--creme);padding:80px 20px;}
+#pain h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,4vw,2.8rem);
+  font-weight:700;color:var(--text-dark);text-align:center;margin-bottom:12px;line-height:1.2;}
+.pain-sub{text-align:center;color:var(--text-mid);font-size:1rem;max-width:480px;
+  margin:0 auto 52px;line-height:1.65;}
+.pain-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;}
+.pain-card{background:white;border-radius:16px;padding:28px 24px;
+  border-left:4px solid var(--roxo);
+  box-shadow:0 4px 20px rgba(116,87,215,.08);}
+.pain-icon{font-size:1.8rem;margin-bottom:14px;}
+.pain-card h3{font-size:1rem;font-weight:800;color:var(--text-dark);margin-bottom:8px;}
+.pain-card p{font-size:.88rem;color:var(--text-mid);line-height:1.6;}
+.pain-turn{text-align:center;margin-top:44px;padding:30px;
+  background:linear-gradient(135deg,#F0EAF9,#E8F5FF);border-radius:20px;}
+.pain-turn p{font-family:'Cormorant Garamond',serif;font-size:1.55rem;font-style:italic;
+  color:var(--text-dark);line-height:1.5;}
+.pain-turn p strong{color:var(--roxo);font-style:normal;}
+
+/* ── PRODUCT ────────────────────────────────── */
+#product{background:linear-gradient(160deg,#13103A 0%,#1E1535 100%);
+  padding:80px 20px;}
+#product h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,4vw,2.9rem);
+  font-weight:700;color:white;text-align:center;margin-bottom:14px;line-height:1.2;}
+.product-sub{text-align:center;color:rgba(255,255,255,.65);font-size:.98rem;
+  max-width:520px;margin:0 auto 52px;line-height:1.7;}
+.features-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;}
+.feature-card{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);
+  border-radius:16px;padding:24px;transition:background .2s,border-color .2s;}
+.feature-card:hover{background:rgba(255,255,255,.09);border-color:rgba(244,189,75,.25);}
+.feature-icon{font-size:1.8rem;margin-bottom:14px;}
+.feature-card h3{font-size:.98rem;font-weight:800;color:white;margin-bottom:8px;}
+.feature-card p{font-size:.84rem;color:rgba(255,255,255,.58);line-height:1.6;}
+.feature-tag{display:inline-block;background:rgba(244,189,75,.15);border-radius:6px;
+  padding:3px 9px;font-size:.68rem;font-weight:800;color:var(--gold);
+  letter-spacing:.06em;text-transform:uppercase;margin-top:10px;}
+
+/* ── FOR WHO ────────────────────────────────── */
+#forWho{background:var(--creme);padding:80px 20px;}
+#forWho h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,4vw,2.8rem);
+  font-weight:700;color:var(--text-dark);text-align:center;margin-bottom:48px;}
+.for-who-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;}
+.for-who-card{border-radius:20px;padding:32px 28px;position:relative;overflow:hidden;}
+.for-who-card.young{background:linear-gradient(135deg,#FFF5E0,#FFEDD5);}
+.for-who-card.older{background:linear-gradient(135deg,#EEF5FF,#E8F0FF);}
+.fw-age-tag{display:inline-flex;align-items:center;gap:6px;border-radius:20px;
+  padding:5px 14px;font-size:.72rem;font-weight:800;letter-spacing:.06em;
+  text-transform:uppercase;margin-bottom:16px;}
+.young .fw-age-tag{background:rgba(244,150,30,.15);color:#C07000;}
+.older .fw-age-tag{background:rgba(116,87,215,.12);color:var(--roxo);}
+.for-who-card h3{font-family:'Cormorant Garamond',serif;font-size:1.55rem;font-weight:700;
+  color:var(--text-dark);margin-bottom:14px;}
+.fw-list{list-style:none;}
+.fw-list li{font-size:.88rem;color:var(--text-mid);padding:5px 0;padding-left:20px;
+  position:relative;}
+.fw-list li::before{content:'✓';position:absolute;left:0;font-weight:800;color:var(--verde);}
+
+/* ── TESTIMONIALS ───────────────────────────── */
+#testimonials{background:var(--noite2);padding:80px 20px;}
+#testimonials h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,4vw,2.8rem);
+  font-weight:700;color:white;text-align:center;margin-bottom:44px;}
+.testi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;}
+.testi-card{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);
+  border-radius:18px;padding:28px 24px;}
+.stars{color:var(--gold);font-size:.95rem;letter-spacing:2px;margin-bottom:14px;}
+.testi-text{font-family:'Cormorant Garamond',serif;font-size:1.1rem;font-style:italic;
+  color:rgba(255,255,255,.85);line-height:1.65;margin-bottom:20px;}
+.testi-author{display:flex;align-items:center;gap:12px;}
+.testi-avatar{width:44px;height:44px;border-radius:50%;
+  background:linear-gradient(135deg,var(--roxo),var(--rosa));
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.2rem;flex-shrink:0;}
+.testi-name{font-weight:800;color:white;font-size:.88rem;}
+.testi-loc{font-size:.76rem;color:rgba(255,255,255,.45);}
+.testi-disclaimer{text-align:center;margin-top:24px;font-size:.72rem;
+  color:rgba(255,255,255,.3);}
+
+/* ── WHAT'S INSIDE ──────────────────────────── */
+#inside{background:white;padding:80px 20px;}
+#inside h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,4vw,2.8rem);
+  font-weight:700;color:var(--text-dark);text-align:center;margin-bottom:44px;}
+.inside-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;}
+.inside-item{display:flex;align-items:flex-start;gap:14px;padding:16px 18px;
+  border-radius:12px;background:var(--creme);}
+.inside-icon{font-size:1.4rem;flex-shrink:0;margin-top:2px;}
+.inside-item h4{font-size:.92rem;font-weight:800;color:var(--text-dark);margin-bottom:4px;}
+.inside-item p{font-size:.8rem;color:var(--text-mid);line-height:1.5;}
+
+/* ── GUARANTEE ──────────────────────────────── */
+#guarantee{background:linear-gradient(135deg,#F0FFF6,#E8F5FF);padding:60px 20px;}
+.guarantee-inner{max-width:640px;margin:0 auto;text-align:center;}
+.guarantee-badge{width:80px;height:80px;border-radius:50%;
+  background:linear-gradient(135deg,var(--verde),#3AB07A);
+  display:flex;align-items:center;justify-content:center;
+  font-size:2rem;margin:0 auto 20px;
+  box-shadow:0 8px 24px rgba(96,200,163,.35);}
+#guarantee h2{font-family:'Cormorant Garamond',serif;font-size:2rem;
+  font-weight:700;color:var(--text-dark);margin-bottom:14px;}
+#guarantee p{font-size:.95rem;color:var(--text-mid);line-height:1.7;max-width:480px;margin:0 auto;}
+
+/* ── PRICE / CTA ────────────────────────────── */
+#pricing{background:var(--noite);padding:80px 20px;}
+#pricing h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,4vw,2.9rem);
+  font-weight:700;color:white;text-align:center;margin-bottom:8px;}
+.pricing-sub{text-align:center;color:rgba(255,255,255,.6);font-size:.95rem;
+  margin-bottom:40px;}
+.pricing-card{background:rgba(255,255,255,.05);border:1px solid rgba(244,189,75,.3);
+  border-radius:24px;padding:40px 32px;max-width:480px;margin:0 auto;text-align:center;
+  box-shadow:0 20px 60px rgba(0,0,0,.3);}
+.price-tag{margin-bottom:24px;}
+.price-original{font-size:.9rem;color:rgba(255,255,255,.4);text-decoration:line-through;
+  margin-bottom:4px;}
+.price-amount{font-family:'Cormorant Garamond',serif;font-size:4rem;font-weight:700;
+  color:var(--gold);line-height:1;}
+.price-currency{font-size:1.8rem;vertical-align:top;margin-top:10px;display:inline-block;}
+.price-period{font-size:.85rem;color:rgba(255,255,255,.45);margin-top:4px;}
+.pricing-includes{text-align:left;margin:24px 0;display:flex;flex-direction:column;gap:10px;}
+.price-include{display:flex;align-items:center;gap:10px;font-size:.88rem;
+  color:rgba(255,255,255,.75);}
+.price-include .pi-icon{color:var(--gold);font-size:1rem;flex-shrink:0;}
+.pricing-cta-wrap{margin-top:28px;}
+.pricing-cta-wrap .btn{width:100%;font-size:1.15rem;justify-content:center;}
+.price-security{display:flex;align-items:center;justify-content:center;gap:8px;
+  margin-top:16px;font-size:.76rem;color:rgba(255,255,255,.35);}
+.payment-icons{display:flex;justify-content:center;gap:8px;margin-top:14px;flex-wrap:wrap;}
+.pay-icon{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);
+  border-radius:6px;padding:4px 10px;font-size:.7rem;color:rgba(255,255,255,.5);
+  font-weight:700;}
+
+/* ── FAQ ─────────────────────────────────────── */
+#faq{background:var(--creme2);padding:80px 20px;}
+#faq h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,4vw,2.5rem);
+  font-weight:700;color:var(--text-dark);text-align:center;margin-bottom:40px;}
+.faq-list{max-width:680px;margin:0 auto;display:flex;flex-direction:column;gap:12px;}
+.faq-item{background:white;border-radius:14px;padding:20px 24px;
+  border:1px solid rgba(116,87,215,.1);}
+.faq-q{font-weight:800;font-size:.95rem;color:var(--text-dark);
+  cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;}
+.faq-q::after{content:'+';font-size:1.4rem;color:var(--roxo);flex-shrink:0;
+  transition:transform .2s;}
+.faq-item.open .faq-q::after{transform:rotate(45deg);}
+.faq-a{font-size:.88rem;color:var(--text-mid);line-height:1.7;
+  max-height:0;overflow:hidden;transition:max-height .3s ease,margin .3s;}
+.faq-item.open .faq-a{max-height:300px;margin-top:12px;}
+
+/* ── FINAL CTA ───────────────────────────────── */
+#finalCta{background:linear-gradient(135deg,#0F0C1E 0%,#2A1A50 100%);
+  padding:80px 20px;text-align:center;}
+.final-star{font-size:3rem;margin-bottom:20px;display:block;
+  animation:pulse 2s ease-in-out infinite;}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:1;}50%{transform:scale(1.1);opacity:.85;}}
+#finalCta h2{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,5vw,3.4rem);
+  font-weight:700;color:white;margin-bottom:16px;line-height:1.15;}
+#finalCta h2 em{color:var(--gold);font-style:normal;}
+.final-sub{font-size:1rem;color:rgba(255,255,255,.65);max-width:440px;
+  margin:0 auto 36px;line-height:1.7;}
+
+/* ── FOOTER ──────────────────────────────────── */
+footer{background:var(--noite);padding:32px 20px;text-align:center;}
+.footer-logo{font-family:'Cormorant Garamond',serif;font-size:1.1rem;
+  font-weight:700;color:rgba(255,255,255,.6);margin-bottom:10px;}
+.footer-links{display:flex;justify-content:center;gap:20px;flex-wrap:wrap;
+  font-size:.76rem;color:rgba(255,255,255,.3);}
+.footer-links a{color:inherit;text-decoration:none;}
+.footer-links a:hover{color:rgba(255,255,255,.6);}
+.footer-copy{font-size:.72rem;color:rgba(255,255,255,.25);margin-top:12px;}
+
+/* ── RESPONSIVE ──────────────────────────────── */
+@media(max-width:600px){
+  #hero{padding:60px 16px 50px;}
+  .btn-lg{font-size:1rem;padding:18px 36px;}
+  .pricing-card{padding:28px 20px;}
+  .price-amount{font-size:3.2rem;}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <a class="nav-logo" href="#hero">
+      ⭐ <span>Sementinha de Fé</span>
+    </a>
+    <div class="nav-cta">
+      <a class="btn" href="https://pay.hotmart.com/XXXXXXXXX" target="_blank"
+         onclick="gtag('event','click_nav_cta',{'event_category':'CTA'});">
+        Comprar ahora
+      </a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="container" style="max-width:800px;">
+    <div class="hero-eyebrow">
+      <span class="hero-star">🙏</span>
+      Guía Digital Interactiva para Familias Cristianas
+    </div>
+    <h1>¿Intentas orar con tus hijos y no sabes<br><em>por dónde empezar?</em></h1>
+    <p class="hero-sub">
+      Este libro digital te da todo lo que necesitas para crear una rutina
+      de oración en familia — paso a paso, con amor y sin presión.
+    </p>
+    <div class="hero-cta-group">
+      <a class="btn btn-lg" href="https://pay.hotmart.com/XXXXXXXXX" target="_blank"
+         onclick="gtag('event','conversion',{'send_to':'AW-XXXXXXXXXX/XXXXXXXXXX'});">
+        ✨ Quiero empezar hoy — €9,70
+      </a>
+      <span class="hero-price-note">Acceso inmediato · <strong>Pago único</strong> · Sin suscripción</span>
+    </div>
+    <div class="hero-badges">
+      <div class="badge"><span>📱</span> Funciona en celular, tablet y PC</div>
+      <div class="badge"><span>🌍</span> En español · Disponible en todo el mundo</div>
+      <div class="badge"><span>⚡</span> Acceso instantáneo</div>
+      <div class="badge"><span>👶</span> Para niños de 3 a 12 años</div>
+    </div>
+    <!-- Mockup visual -->
+    <div class="hero-img-wrap">
+      <div class="hero-device-mock">
+        <div class="hero-device-bar">
+          <div class="browser-dot" style="background:#ff5f57;"></div>
+          <div class="browser-dot" style="background:#ffbd2e;"></div>
+          <div class="browser-dot" style="background:#28c840;"></div>
+          <span style="font-size:.7rem;color:rgba(255,255,255,.3);margin-left:8px;">📖 Mi Primer Camino de Oración en Familia</span>
+        </div>
+        <div class="hero-screen-text" style="background:linear-gradient(135deg,#15122B,#2A1A40);">
+          <div class="screen-title">🙏 Mi Primer Camino<br>de Oración en Familia</div>
+          <p style="color:rgba(255,255,255,.55);font-size:.8rem;margin-bottom:14px;">
+            Libro Digital Interactivo — 30 páginas + actividades + quiz + mapa mental
+          </p>
+          <div class="screen-pages">
+            <div class="screen-page"><span class="screen-page-num">30</span>Páginas interactivas</div>
+            <div class="screen-page"><span class="screen-page-num">20+</span>Oraciones listas</div>
+            <div class="screen-page"><span class="screen-page-num">8</span>Preguntas de quiz</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST STRIP -->
+<div id="trust">
+  <div class="trust-inner">
+    <div class="trust-item"><span>⭐⭐⭐⭐⭐</span><span>Calificación 5/5 por familias</span></div>
+    <div class="trust-item"><span>🔒</span><span>Pago seguro con Hotmart</span></div>
+    <div class="trust-item"><span>✅</span><span>Garantía de 7 días</span></div>
+    <div class="trust-item"><span>📲</span><span>Acceso 100% online</span></div>
+    <div class="trust-item"><span>🌍</span><span>Disponible en todo el mundo</span></div>
+  </div>
+</div>
+
+<!-- PAIN -->
+<section id="pain">
+  <div class="container">
+    <span class="section-label">¿Te suena conocido?</span>
+    <h2>Los padres no oran con sus hijos<br>por estas razones</h2>
+    <p class="pain-sub">No es falta de fe. Es falta de una guía práctica que te diga exactamente qué decir y cómo empezar.</p>
+    <div class="pain-grid">
+      <div class="pain-card">
+        <div class="pain-icon">😰</div>
+        <h3>"No sé las palabras correctas"</h3>
+        <p>Sientes que necesitas una oración perfecta y elaborada para que Dios te escuche. Resultado: no oras nunca.</p>
+      </div>
+      <div class="pain-card">
+        <div class="pain-icon">🤷</div>
+        <h3>"Mi hijo no quiere orar"</h3>
+        <p>Los primeros intentos terminaron en distracción o negativa. No sabes cómo hacerlo interesante para ellos.</p>
+      </div>
+      <div class="pain-card">
+        <div class="pain-icon">⏰</div>
+        <h3>"No tenemos tiempo ni rutina"</h3>
+        <p>El día está siempre lleno. La oración se queda para "algún día" que nunca llega.</p>
+      </div>
+    </div>
+    <div class="pain-turn">
+      <p>Y mientras tanto, cada noche que pasa sin orar juntos es una semilla que <strong>no se está plantando</strong> en el corazón de tu hijo.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCT -->
+<section id="product">
+  <div class="container">
+    <span class="section-label" style="text-align:center;display:block;">La solución</span>
+    <h2>Todo lo que necesitas para empezar<br>— en un solo lugar</h2>
+    <p class="product-sub">
+      Un libro digital interactivo con oraciones listas, actividades, rutinas y consejos
+      — para que la oración en familia sea algo natural, dulce y constante.
+    </p>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">🙏</div>
+        <h3>20+ Oraciones listas para usar</h3>
+        <p>Oraciones cortas y sencillas para cada momento — antes de dormir, antes de comer, con miedo, de gratitud...</p>
+        <span class="feature-tag">Disponibles al instante</span>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🌙</div>
+        <h3>Guión de 5 y 10 minutos</h3>
+        <p>Paso a paso exacto para tu rutina nocturna — Preparar, Agradecer, Orar, Bendecir y Abrazo final.</p>
+        <span class="feature-tag">Para 3-7 y 7-12 años</span>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🎨</div>
+        <h3>Actividades interactivas</h3>
+        <p>Tarro de la gratitud, estrellita de la oración, dibujo para Dios, oración con las manitas y más.</p>
+        <span class="feature-tag">Niños aprenden jugando</span>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">📓</div>
+        <h3>Diario de oración infantil</h3>
+        <p>Campos para que los niños expresen gratitud, peticiones y sentimientos — conectando fe y emoción.</p>
+        <span class="feature-tag">Para 7 a 12 años</span>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🗓️</div>
+        <h3>Plan práctico de 7 días</h3>
+        <p>Un tema diferente cada día para que la primera semana sea memorable y crees el hábito sin esfuerzo.</p>
+        <span class="feature-tag">Empieza hoy mismo</span>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🧠</div>
+        <h3>Mapa mental + Quiz interactivo</h3>
+        <p>Visualiza todo el contenido y pon a prueba lo aprendido con 8 preguntas con explicaciones detalladas.</p>
+        <span class="feature-tag">Aprendizaje profundo</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOR WHO -->
+<section id="forWho">
+  <div class="container">
+    <span class="section-label" style="text-align:center;display:block;">¿Para quién es?</span>
+    <h2>Adaptado a la edad de tu hijo</h2>
+    <div class="for-who-grid">
+      <div class="for-who-card young">
+        <div class="fw-age-tag">🌟 3 a 7 años</div>
+        <h3>Los pequeñitos del hogar</h3>
+        <ul class="fw-list">
+          <li>Oraciones cortas de 20 palabras</li>
+          <li>Con gestos y canciones</li>
+          <li>Sistema de estrellitas de logros</li>
+          <li>Actividades de dibujo y creatividad</li>
+          <li>Guión completo de 5 minutos</li>
+          <li>Oraciones para repetir juntos</li>
+        </ul>
+      </div>
+      <div class="for-who-card older">
+        <div class="fw-age-tag">✨ 7 a 12 años</div>
+        <h3>Los que ya hacen preguntas</h3>
+        <ul class="fw-list">
+          <li>Oraciones con espacio para sus palabras</li>
+          <li>Diario de fe y sentimientos</li>
+          <li>Cómo responder dudas sobre Dios</li>
+          <li>Guión de 10 minutos en profundidad</li>
+          <li>Actividades: carta a Dios, lista de gratitud</li>
+          <li>Frases para fortalecer su fe</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="container">
+    <span class="section-label" style="text-align:center;display:block;">Lo que dicen las familias</span>
+    <h2>Padres que ya empezaron</h2>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p class="testi-text">"Llevaba meses con la intención de orar con mis hijos y no sabía cómo hacerlo sin que se aburriesen. Con esta guía empezamos la primera noche misma. Mi hija de 5 años ya pide 'la oración de la estrelliita' antes de dormir."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">👩</div>
+          <div>
+            <div class="testi-name">María García</div>
+            <div class="testi-loc">Madrid, España · Mamá de 2 hijos</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p class="testi-text">"El plan de 7 días fue un regalo del cielo. Antes del día 3 mi hijo ya me preguntaba '¿cuándo vamos a orar, mamá?'. El contenido es práctico, cálido y funciona de verdad con niños reales, no niños de película."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">👩‍🦱</div>
+          <div>
+            <div class="testi-name">Laura Méndez</div>
+            <div class="testi-loc">Ciudad de México · Mamá de 3 hijos</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p class="testi-text">"Lo que más me gustó fue la sección para niños mayores. Mi hijo de 9 años tiene muchas preguntas sobre Dios y no sabía cómo responderle. Esta guía me dio las palabras exactas. Ahora oramos juntos 10 minutos cada noche."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">👩‍🦰</div>
+          <div>
+            <div class="testi-name">Carolina Ruiz</div>
+            <div class="testi-loc">Bogotá, Colombia · Mamá de 1 hijo</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="testi-disclaimer">* Testimonios de ejemplo — serán reemplazados por reales</p>
+  </div>
+</section>
+
+<!-- WHAT'S INSIDE -->
+<section id="inside">
+  <div class="container">
+    <span class="section-label" style="text-align:center;display:block;">Contenido completo</span>
+    <h2>Todo lo que incluye tu guía</h2>
+    <div class="inside-list">
+      <div class="inside-item"><span class="inside-icon">📖</span><div><h4>30 páginas interactivas</h4><p>Contenido dividido por edades, temas y momentos del día.</p></div></div>
+      <div class="inside-item"><span class="inside-icon">🙏</span><div><h4>20+ Oraciones listas</h4><p>Para gratitud, miedos, familia, antes de dormir, recomenzar y más.</p></div></div>
+      <div class="inside-item"><span class="inside-icon">🌙</span><div><h4>Guión de 5 minutos (3-7 años)</h4><p>Paso a paso: Preparar → Agradecer → Orar → Bendecir → Abrazo.</p></div></div>
+      <div class="inside-item"><span class="inside-icon">⏱️</span><div><h4>Guión de 10 minutos (7-12 años)</h4><p>Conversación, versículo bíblico, petición y oración propia del niño.</p></div></div>
+      <div class="inside-item"><span class="inside-icon">🎨</span><div><h4>5 Actividades interactivas</h4><p>Tarro, Estrellita, Dibujo, Manitas y Abrazo de oración familiar.</p></div></div>
+      <div class="inside-item"><span class="inside-icon">📓</span><div><h4>Diario de oración infantil</h4><p>Gratitud, petición y sentimientos — para niños de 7 a 12 años.</p></div></div>
+      <div class="inside-item"><span class="inside-icon">💬</span><div><h4>Frases que los padres pueden usar</h4><p>5 frases exactas para invitar, motivar y fortalecer la fe del niño.</p></div></div>
+      <div class="inside-item"><span class="inside-icon">⚠️</span><div><h4>6 Errores que debes evitar</h4><p>Cómo no alejar a tu hijo de la oración — con alternativas concretas.</p></div></div>
+      <div class="inside-item"><span class="inside-icon">🗓️</span><div><h4>Plan práctico de 7 días</h4><p>Un tema diferente cada día para crear el hábito desde el primer día.</p></div></div>
+      <div class="inside-item"><span class="inside-icon">🧠</span><div><h4>Mapa mental visual</h4><p>Visión completa de todo el libro en un solo diagrama interactivo.</p></div></div>
+      <div class="inside-item"><span class="inside-icon">🎯</span><div><h4>Quiz interactivo</h4><p>8 preguntas para consolidar lo aprendido con explicaciones detalladas.</p></div></div>
+      <div class="inside-item"><span class="inside-icon">📱</span><div><h4>Funciona en cualquier dispositivo</h4><p>Celular, tablet, computador — sin app, sin descarga, sin internet continuo.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- GUARANTEE -->
+<section id="guarantee">
+  <div class="container">
+    <div class="guarantee-inner">
+      <div class="guarantee-badge">🛡️</div>
+      <span class="section-label" style="color:var(--verde);">Sin riesgo</span>
+      <h2>Garantía de 7 días</h2>
+      <p>Si en los primeros 7 días sientes que el contenido no es lo que esperabas, te devolvemos el dinero sin preguntas. Compras con total tranquilidad.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing">
+  <div class="container">
+    <span class="section-label" style="text-align:center;display:block;">Invierte en la fe de tu familia</span>
+    <h2>Acceso completo por una vez</h2>
+    <p class="pricing-sub">Un pago único — acceso de por vida a todo el contenido.</p>
+    <div class="pricing-card">
+      <div class="price-tag">
+        <div class="price-original">Valor normal: €19,90</div>
+        <div class="price-amount"><span class="price-currency">€</span>9<span style="font-size:2.5rem;">,70</span></div>
+        <div class="price-period">Pago único · Acceso inmediato · De por vida</div>
+      </div>
+      <div class="pricing-includes">
+        <div class="price-include"><span class="pi-icon">✅</span><span>30 páginas interactivas completas</span></div>
+        <div class="price-include"><span class="pi-icon">✅</span><span>20+ Oraciones listas para usar</span></div>
+        <div class="price-include"><span class="pi-icon">✅</span><span>Guiones de 5 y 10 minutos</span></div>
+        <div class="price-include"><span class="pi-icon">✅</span><span>Plan de 7 días + Actividades</span></div>
+        <div class="price-include"><span class="pi-icon">✅</span><span>Quiz + Mapa mental + Diario</span></div>
+        <div class="price-include"><span class="pi-icon">✅</span><span>Funciona en todos los dispositivos</span></div>
+        <div class="price-include"><span class="pi-icon">✅</span><span>Garantía de 7 días</span></div>
+      </div>
+      <div class="pricing-cta-wrap">
+        <a class="btn" href="https://pay.hotmart.com/XXXXXXXXX" target="_blank"
+           onclick="gtag('event','conversion',{'send_to':'AW-XXXXXXXXXX/XXXXXXXXXX'});">
+          ✨ Quiero el libro ahora — €9,70
+        </a>
+      </div>
+      <div class="price-security">🔒 Pago seguro · Hotmart · Datos protegidos</div>
+      <div class="payment-icons">
+        <span class="pay-icon">💳 Visa</span>
+        <span class="pay-icon">💳 Mastercard</span>
+        <span class="pay-icon">🏦 Transferencia</span>
+        <span class="pay-icon">📱 Paypal</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="container">
+    <h2>Preguntas frecuentes</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-q">¿Necesito descargar algo?</div>
+        <div class="faq-a">No. El libro es 100% online — funciona directamente en el navegador de tu celular, tablet o computador. No hay app que instalar. Solo abres el enlace y ya tienes acceso a todo.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">¿Cuándo recibo el acceso después de pagar?</div>
+        <div class="faq-a">El acceso es inmediato. En cuanto confirmes el pago recibirás un email con el enlace directo. En menos de 5 minutos ya puedes empezar con tu familia.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">¿Es un libro para niños de qué edad exactamente?</div>
+        <div class="faq-a">El contenido está dividido en dos secciones: niños de 3 a 7 años (oraciones cortas, actividades lúdicas, guión de 5 minutos) y niños de 7 a 12 años (diario de fe, oraciones más elaboradas, guión de 10 minutos). Los padres pueden aplicar cualquier sección según el desarrollo de su hijo.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">¿Necesito saber mucho sobre la Biblia para usar esto?</div>
+        <div class="faq-a">No. Este libro fue creado exactamente para padres que quieren crear una rutina de fe pero no se sienten "expertos". No necesitas teología — solo amor y constancia. El libro te guía paso a paso.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">¿Puedo usarlo si mis hijos tienen edades diferentes?</div>
+        <div class="faq-a">Sí, perfectamente. El libro tiene secciones específicas para cada grupo de edad, y también hay actividades y oraciones que funcionan para toda la familia junta, independientemente de la edad.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">¿Cómo funciona la garantía?</div>
+        <div class="faq-a">Si en los 7 primeros días sientes que el libro no cumplió tus expectativas, contactas con Hotmart y recibes tu dinero de vuelta sin complicaciones. El riesgo es cero.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section id="finalCta">
+  <div class="container-sm" style="text-align:center;">
+    <span class="final-star">⭐</span>
+    <h2>Hoy es el día de<br><em>plantar esa semilla</em></h2>
+    <p class="final-sub">
+      Cada oración que hagas con tu hijo hoy resonará en su corazón
+      por el resto de su vida. Empieza esta noche.
+    </p>
+    <a class="btn btn-lg" href="https://pay.hotmart.com/XXXXXXXXX" target="_blank"
+       onclick="gtag('event','conversion',{'send_to':'AW-XXXXXXXXXX/XXXXXXXXXX'});">
+      ✨ Comenzar mi jornada — €9,70
+    </a>
+    <p style="margin-top:16px;font-size:.8rem;color:rgba(255,255,255,.35);">
+      Acceso inmediato · Pago seguro · Garantía 7 días
+    </p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">⭐ Sementinha de Fé</div>
+  <div class="footer-links">
+    <a href="#">Política de Privacidad</a>
+    <a href="#">Términos de Uso</a>
+    <a href="#">Contacto</a>
+  </div>
+  <p class="footer-copy">© 2025 Sementinha de Fé · Todos los derechos reservados</p>
+</footer>
+
+<script>
+// FAQ accordion
+document.querySelectorAll('.faq-q').forEach(q=>{
+  q.addEventListener('click',()=>{
+    const item=q.closest('.faq-item');
+    const wasOpen=item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('open'));
+    if(!wasOpen) item.classList.add('open');
+  });
+});
+
+// Track scroll depth for Google Ads
+let tracked={25:false,50:false,75:false,100:false};
+window.addEventListener('scroll',()=>{
+  const pct=Math.round((window.scrollY/(document.body.scrollHeight-window.innerHeight))*100);
+  [25,50,75,100].forEach(d=>{
+    if(pct>=d && !tracked[d]){
+      tracked[d]=true;
+      gtag('event','scroll_depth',{'event_category':'Engagement','event_label':d+'%'});
+    }
+  });
+},{passive:true});
+</script>
+
+</body>
+</html>
